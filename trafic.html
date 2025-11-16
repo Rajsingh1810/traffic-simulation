@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🚗 Agent-Based Traffic Simulation</h1>
+    
+    <div class="stats">
+        <span>🚗 Vehicles: <span id="vehicleCount">0</span></span>
+        <span>⏱️ Time: <span id="timeDisplay">0</span>s</span>
+        <span>🚦 Light: <span id="lightStatus">GREEN</span></span>
+    </div>
+    
+    <canvas id="canvas" width="800" height="400"></canvas>
+    
+    <div class="controls">
+        <div class="control-group">
+            <button id="playPause">▶️ Play</button>
+            <button id="reset">🔄 Reset</button>
+        </div>
+        
+        <div class="control-group">
+            <label for="spawnRate">Spawn Rate</label>
+            <input type="range" id="spawnRate" min="0" max="100" value="30">
+            <span class="value-display" id="spawnRateValue">30%</span>
+        </div>
+        
+        <div class="control-group">
+            <label for="speedLimit">Speed Limit</label>
+            <input type="range" id="speedLimit" min="20" max="120" value="80">
+            <span class="value-display" id="speedLimitValue">80 km/h</span>
+        </div>
+        
+        <div class="control-group">
+            <label for="safeDistance">Safe Distance</label>
+            <input type="range" id="safeDistance" min="10" max="100" value="40">
+            <span class="value-display" id="safeDistanceValue">40m</span>
+        </div>
+        
+        <div class="control-group">
+            <label for="trafficLightInterval">Light Cycle (sec)</label>
+            <input type="range" id="trafficLightInterval" min="3" max="20" value="8">
+            <span class="value-display" id="trafficLightIntervalValue">8s</span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
